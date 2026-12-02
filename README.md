@@ -24,10 +24,10 @@ Vanaf versie 2.2.0 kijkt de app zelf één keer per dag of er een nieuwe versie 
 
 ### Street View instellen (eenmalig per telefoon)
 
-De app bevat geen Google-sleutel; die scan je als QR-code. De app vraagt *Wie ben jij?*:
+De app bevat geen Google-sleutel. De app vraagt *Wie ben jij?*:
 
-- **Ik ben de eerste in huis** — de beheerder toont de QR-code op de pc (`npm run key:qr` in de GeoGokker-map). Scannen, klaar. Plakken van de sleutel kan ook.
-- **Iemand in huis speelt al** — op die telefoon: *Instellingen → Google-sleutel → Delen met een andere telefoon → Toon QR-code*, en scannen. De pc is niet nodig.
+- **Ik ben de beheerder** — jij maakt één keer een Google-sleutel (± 10–20 minuten; op pc, tablet of telefoon). In de app staat een stappenplan met de tijd per stap: tik bij de eerste start op *📖 Stappenplan*, of later op **?** → *Street View-sleutel*. Kopieer daarna de sleutel en tik *Sleutel plakken → 📋 Plakken uit klembord*. Gemaakt op de pc? Kopieer hem dan met Google Lens van het scherm.
+- **Iemand in huis speelt al** — op de telefoon van de beheerder: *Instellingen → Google-sleutel → Delen met een andere telefoon*, kies of jouw telefoon verder mag delen, *Toon QR-code*, en scannen. De pc is niet nodig.
 
 Zie je een testbeeld van Amsterdam, dan werkt het. Werkt de sleutel niet? De beheerder controleert in Google Cloud dat de sleutel de verwijzer `https://app.geogokker.invalid/*` toestaat en de **Maps Embed API** en **Street View Static API** mag gebruiken.
 
@@ -57,10 +57,10 @@ From version 2.2.0 the app checks once a day for a new version (also via *Settin
 
 ### Set up Street View (once per phone)
 
-The app contains no Google key; you scan it as a QR code. The app asks *Who are you?*:
+The app contains no Google key. The app asks *Who are you?*:
 
-- **I'm the first one in the house** — the admin shows the QR code on the PC (`npm run key:qr` in the GeoGokker folder). Scan, done. Pasting the key works too.
-- **Someone here already plays** — on that phone: *Settings → Google key → Share with another phone → Show QR code*, and scan. No PC needed.
+- **I'm the admin** — you create a Google key once (about 10–20 minutes; on a PC, tablet or phone). The app has a step-by-step guide with the time per step: tap *📖 Step-by-step* at the first start, or later **?** → *Street View key*. Then copy the key and tap *Paste key → 📋 Paste from clipboard*. Created it on the PC? Copy it from the screen with Google Lens on your phone.
+- **Someone here already plays** — on the admin's phone: *Settings → Google key → Share with another phone*, choose whether your phone may share it further, *Show QR code*, and scan. No PC needed.
 
 See a test view of Amsterdam? Then it works. Key not working? The admin checks in Google Cloud that the key allows the referrer `https://app.geogokker.invalid/*` and may use the **Maps Embed API** and **Street View Static API**.
 
