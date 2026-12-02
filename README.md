@@ -31,6 +31,12 @@ De app bevat geen Google-sleutel. De app vraagt *Wie ben jij?*:
 
 Zie je een testbeeld van Amsterdam, dan werkt het. Werkt de sleutel niet? De beheerder controleert in Google Cloud dat de sleutel de verwijzer `https://app.geogokker.invalid/*` toestaat en de **Maps Embed API** en **Street View Static API** mag gebruiken.
 
+### Kosten
+
+GeoGokker is gratis: geen advertenties, geen aankopen, geen account. Spelers betalen niets.
+
+De **beheerder** moet bij Google wel één keer een **betaalmethode** opgeven: Google eist een factureringsaccount, ook voor gratis onderdelen ([bron](https://developers.google.com/maps/documentation/embed/quickstart)). In Nederland kan dat met een creditcard of betaalpas (Visa, Mastercard, American Express) of met je bankrekening via automatische incasso; sommige passen met extra verificatie accepteert Google niet ([bron](https://docs.cloud.google.com/billing/docs/resources/currency)). De onderdelen die GeoGokker gebruikt zijn **gratis**: de Maps Embed API (de beelden, onbeperkt; [bron](https://developers.google.com/maps/documentation/embed/usage-and-billing)) en de Street View-metadata ([bron](https://developers.google.com/maps/documentation/streetview/metadata)). Bij normaal gebruik betaal je dus €0; het stappenplan in de app zet ook een budgetalarm. Street View via 4G/5G gaat wel van je databundel af.
+
 ### Spelen
 
 Alleen, met de **Dagelijkse uitdaging** (iedereen dezelfde vijf locaties), of samen in een **Party** via hetzelfde Wi-Fi. Alle uitleg staat in de app onder **?** rechtsboven.
@@ -63,6 +69,12 @@ The app contains no Google key. The app asks *Who are you?*:
 - **Someone here already plays** — on the admin's phone: *Settings → Google key → Share with another phone*, choose whether your phone may share it further, *Show QR code*, and scan. No PC needed.
 
 See a test view of Amsterdam? Then it works. Key not working? The admin checks in Google Cloud that the key allows the referrer `https://app.geogokker.invalid/*` and may use the **Maps Embed API** and **Street View Static API**.
+
+### Costs
+
+GeoGokker is free: no ads, no purchases, no account. Players pay nothing.
+
+The **admin** does have to add a **payment method** at Google once: Google requires a billing account, even for free services ([source](https://developers.google.com/maps/documentation/embed/quickstart)). In the Netherlands that can be a credit or debit card (Visa, Mastercard, American Express) or your bank account via direct debit; Google does not accept some cards that need extra verification ([source](https://docs.cloud.google.com/billing/docs/resources/currency)). The parts GeoGokker uses are **free**: the Maps Embed API (the imagery, unlimited; [source](https://developers.google.com/maps/documentation/embed/usage-and-billing)) and the Street View metadata ([source](https://developers.google.com/maps/documentation/streetview/metadata)). With normal use you pay €0; the in-app guide also sets up a budget alert. Street View over 4G/5G does use your mobile data.
 
 ### Play
 
