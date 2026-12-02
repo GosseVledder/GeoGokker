@@ -18,6 +18,10 @@ Raad waar ter wereld je bent aan de hand van Street View — een spel voor het h
 2. Open het gedownloade bestand en sta *installeren uit onbekende bron* toe.
 3. Eerste start: de app zet de locaties klaar (enkele seconden) en vraagt je naam. Taal kiezen kan rechtsboven (NL / EN).
 
+### Updates
+
+Vanaf versie 2.2.0 kijkt de app zelf één keer per dag of er een nieuwe versie is (ook via *Instellingen → Updates*). Tik dan op **Downloaden** en installeer het bestand over de oude app heen; je voortgang blijft bewaard. Heb je 2.1.0 of ouder? Installeer 2.2.0 dan één keer via de link hierboven.
+
 ### Street View instellen (eenmalig per telefoon)
 
 De app bevat geen Google-sleutel; die scan je als QR-code. De app vraagt *Wie ben jij?*:
@@ -46,6 +50,10 @@ Guess where in the world you are from Street View — a game for the whole house
 1. Open the link above on your Android phone (Android 7 or newer).
 2. Open the downloaded file and allow *install from unknown sources*.
 3. First start: the app prepares the locations (a few seconds) and asks your name. Pick your language at the top right (NL / EN).
+
+### Updates
+
+From version 2.2.0 the app checks once a day for a new version (also via *Settings → Updates*). Tap **Download** and install the file over the old app; your progress is kept. On 2.1.0 or older? Install 2.2.0 once via the link above.
 
 ### Set up Street View (once per phone)
 
